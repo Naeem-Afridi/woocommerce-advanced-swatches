@@ -1,0 +1,153 @@
+/* =========================================
+   Hidden Default WooCommerce Dropdowns
+========================================= */
+
+.was-hidden-select {
+	display: none;
+}
+
+
+/* =========================================
+   Swatches Wrapper
+========================================= */
+
+.was-swatches-wrapper {
+	margin-bottom: 30px;
+}
+
+
+/* =========================================
+   Attribute Group
+========================================= */
+
+.was-attribute-group {
+	margin-bottom: 25px;
+}
+
+
+/* =========================================
+   Attribute Label
+========================================= */
+
+.was-label {
+	font-size: 16px;
+	font-weight: 600;
+	margin-bottom: 12px;
+	color: #111111;
+}
+
+
+/* =========================================
+   Options Wrapper
+========================================= */
+
+.was-options {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+}
+
+
+/* =========================================
+   Shared Swatch Item Styles
+========================================= */
+
+.was-swatch-item {
+	position: relative;
+	cursor: pointer;
+	transition: all 0.25s ease;
+	user-select: none;
+}
+
+
+/* =========================================
+   Active State
+========================================= */
+
+.was-swatch-item.active {
+	border-color: #7a1f4b !important;
+	box-shadow: 0 0 0 1px #7a1f4b;
+}
+
+
+/* =========================================
+   Disabled State
+========================================= */
+
+.was-swatch-item.disabled {
+	opacity: 0.4;
+	cursor: not-allowed;
+	pointer-events: none;
+}
+
+
+/* =========================================
+   Checkmark
+========================================= */
+
+.was-swatch-check {
+	position: absolute;
+	top: 8px;
+	right: 8px;
+
+	width: 20px;
+	height: 20px;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	border-radius: 50%;
+
+	background: #7a1f4b;
+	color: #ffffff;
+
+	font-size: 12px;
+	font-weight: 700;
+
+	opacity: 0;
+	visibility: hidden;
+
+	transition: all 0.2s ease;
+}
+
+
+/* Show checkmark when active */
+
+.was-swatch-item.active .was-swatch-check {
+	opacity: 1;
+	visibility: visible;
+}
+
+
+/* =========================================
+   Accessibility Focus State
+========================================= */
+
+.was-swatch-item:focus {
+	outline: none;
+	box-shadow: 0 0 0 2px rgba(122, 31, 75, 0.2);
+}
+
+/* Hide WooCommerce default variation table */
+table.variations {
+	display: none !important;
+}
+
+
+.was-top-price {
+	margin-bottom: 30px;
+	font-size: 40px;
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.was-top-price del {
+	opacity: 0.5;
+	margin-right: 10px;
+	font-size: 0.8em;
+}
+
+.was-top-price ins {
+	text-decoration: none;
+}

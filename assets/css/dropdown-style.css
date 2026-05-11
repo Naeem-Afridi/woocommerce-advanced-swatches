@@ -1,0 +1,106 @@
+/* =========================================
+   Dropdown Style Wrapper
+========================================= */
+
+.was-style-dropdown {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+
+/* =========================================
+   Dropdown Item
+========================================= */
+
+.was-swatch-dropdown-item {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	min-width: 120px;
+
+	padding: 12px 16px;
+
+	border: 1px solid #dcdcdc;
+	border-radius: 8px;
+
+	background: #ffffff;
+
+	font-size: 14px;
+	font-weight: 500;
+	color: #111111;
+
+	cursor: pointer;
+
+	transition:
+		border-color 0.25s ease,
+		background 0.25s ease,
+		box-shadow 0.25s ease;
+}
+
+
+/* =========================================
+   Hover State
+========================================= */
+
+.was-swatch-dropdown-item:hover {
+	border-color: #7a1f4b;
+}
+
+
+/* =========================================
+   Active State
+========================================= */
+
+.was-swatch-dropdown-item.active {
+	border-color: #7a1f4b;
+	background: #faf5f8;
+	box-shadow: 0 0 0 1px rgba(122, 31, 75, 0.08);
+}
+
+
+/* =========================================
+   Label
+========================================= */
+
+.was-dropdown-label {
+	line-height: 1.4;
+}
+
+
+/* =========================================
+   Disabled State
+========================================= */
+
+.was-swatch-dropdown-item.disabled {
+	background: #f5f5f5;
+	border-color: #e2e2e2;
+	color: #999999;
+}
+
+
+/* =========================================
+   Responsive
+========================================= */
+
+@media (max-width: 767px) {
+
+	.was-style-dropdown {
+		flex-wrap: nowrap;
+		gap: 8px;
+		overflow-x: auto;
+		overflow-y: hidden;
+		scroll-snap-type: x proximity;
+		-webkit-overflow-scrolling: touch;
+		padding-bottom: 10px;
+	}
+
+	.was-swatch-dropdown-item {
+		flex: 0 0 auto;
+		min-width: 118px;
+		width: auto;
+		padding: 10px 14px;
+		scroll-snap-align: start;
+	}
+}

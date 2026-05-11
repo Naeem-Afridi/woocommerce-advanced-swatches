@@ -1,0 +1,130 @@
+/* =========================================
+   Color Swatch Layout
+========================================= */
+
+.was-style-color {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 7px;
+	align-items: center;
+}
+
+
+/* =========================================
+   Color Swatch Item
+========================================= */
+
+.was-swatch-color {
+	position: relative;
+
+	width: 23px;
+	height: 23px;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	border: 1px solid #d5d5d5;
+	border-radius: 50%;
+	background: #ffffff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.16);
+
+	cursor: pointer;
+}
+
+
+/* =========================================
+   Inner Color Box
+========================================= */
+
+.was-color-box {
+	display: block;
+
+	width: 15px;
+	height: 15px;
+
+	border-radius: 50%;
+
+	border: 0;
+
+	transition:
+		transform 0.2s ease,
+		box-shadow 0.25s ease;
+}
+
+
+/* =========================================
+   Hover State
+========================================= */
+
+.was-swatch-color:hover .was-color-box {
+	transform: scale(1.06);
+}
+
+
+/* =========================================
+   Active State
+========================================= */
+
+.was-swatch-color.active {
+	border-color: #2a7de1 !important;
+	box-shadow:
+		0 0 0 1px #2a7de1,
+		0 1px 2px rgba(0, 0, 0, 0.16) !important;
+}
+
+.was-swatch-color.active .was-color-box {
+	box-shadow: none;
+}
+
+
+/* =========================================
+   Checkmark Position
+========================================= */
+
+.was-swatch-color .was-swatch-check {
+	top: -5px;
+	right: -5px;
+}
+
+
+/* =========================================
+   Disabled State
+========================================= */
+
+.was-swatch-color.disabled .was-color-box {
+	opacity: 0.4;
+}
+
+
+/* =========================================
+   White Color Border Fix
+========================================= */
+
+.was-color-box[style*="#ffffff"],
+.was-color-box[style*="#fff"] {
+	box-shadow: inset 0 0 0 1px #cfcfcf;
+}
+
+
+/* =========================================
+   Mobile Carousel
+========================================= */
+
+@media (max-width: 767px) {
+
+	.was-style-color {
+		flex-wrap: nowrap;
+		gap: 8px;
+		overflow-x: auto;
+		overflow-y: hidden;
+		scroll-snap-type: x proximity;
+		-webkit-overflow-scrolling: touch;
+		padding: 2px 2px 8px;
+	}
+
+	.was-style-color .was-swatch-color {
+		flex: 0 0 23px;
+		scroll-snap-align: start;
+	}
+}
