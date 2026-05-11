@@ -16,10 +16,6 @@ Advanced variation swatches plugin for WooCommerce.
 2. Activate plugin
 3. Configure settings
 
-## Screenshots
-
-(Add screenshots)
-
 ## License
 
 GPL v2 or later
